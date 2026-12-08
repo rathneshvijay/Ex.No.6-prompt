@@ -6,6 +6,11 @@
 
 #AI Tools Required:
 
+1) ChatGPT
+2) Google Gemini
+3) Claude
+4) Microsoft Copilot
+
 # Explanation:
 Experiment the persona pattern as a programmer for any specific applications related with your interesting area. 
 Generate the outoput using more than one AI tool and based on the code generation analyse and discussing that. 
