@@ -76,9 +76,6 @@ Prompt 5 – Unit Test Generation:
 Generate unit test cases for normal input, negative numbers, single-element arrays, duplicate elements, and empty arrays.
 
 ## 5. IMPLEMENTATION
-### A. PYTHON PROGRAM
-**Program:**
-
 
 ### A. PYTHON PROGRAM
 
